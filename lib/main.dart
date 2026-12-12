@@ -32,7 +32,7 @@ class RoustanRobertApp extends StatelessWidget {
     );
 
     return MaterialApp(
-      title: 'ROUSTAN ROBERT',
+      title: 'PETERSON CHRISTOPHER',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,
